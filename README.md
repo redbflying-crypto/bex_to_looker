@@ -14,7 +14,7 @@ Course material for SAP BW / BEx practitioners moving to Looker on Google Cloud.
 
 ## Web app online
 
-**https://dhnguyends.github.io/bex_to_looker/**
+**https://redbflying-crypto.github.io/bex_to_looker/**
 
 GitHub Pages publishes the `main` branch as it is (Settings → Pages → Source: **Deploy from a branch**, `main`, `/ (root)`), so every push updates the site.
 The root `index.html` forwards visitors to the app in `Lecture/webapp/`, and `.nojekyll` tells GitHub to serve the files without a Jekyll build.
